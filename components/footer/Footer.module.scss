@@ -1,0 +1,21 @@
+.footer {
+  width: 100%;
+  background-color: #e0e0e0;
+  padding: 25px 0;
+  border-top: 1px solid #ccc;
+  margin-top: auto;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: inherit;
+    color: #444;
+    font-size: 0.95rem;
+  }
+
+  strong {
+    font-weight: 800;
+    color: #000;
+  }
+}

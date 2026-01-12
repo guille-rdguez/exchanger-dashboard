@@ -1,0 +1,16 @@
+$color-primary: #000000;
+$color-header: #111111;
+$color-bg-body: #e0e0e0;
+$color-card-bg: #ffffff;
+$color-text-main: #000000;
+$color-text-light: #666666;
+$color-border: #cccccc;
+
+$font-stack: 'Times New Roman', Times, serif;
+$mobile-breakpoint: 768px;
+
+@mixin desktop {
+  @media (min-width: $mobile-breakpoint) {
+    @content;
+  }
+}
